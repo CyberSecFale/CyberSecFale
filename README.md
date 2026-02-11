@@ -1,4 +1,37 @@
-## Hi there 👋
+# 🛡️ Abbiu Falero | Cybersecurity Analyst & Lab Architect
+
+> **Active CompTIA Core 1 Candidate** | Building Enterprise-Grade Security Simulations
+
+---
+
+### 🚀 Featured Project: Unified Lab Supply Chain
+*Simulating a secure corporate data flow between diverse Linux nodes.*
+
+* **Audit Node**: Kali Linux (Mini PC) - Service monitoring and data injection.
+* **Corporate HQ**: Ubuntu 24.04 (ThinkCentre) - Hardened storage warehouse.
+* **Automation**: Custom Bash scripts (`watchman.sh`) for real-time shipment detection.
+* **Protocols**: Secured via SSH/SCP encrypted tunnels.
+
+---
+
+### 🛠️ Technical Toolkit
+| Category | Tools |
+| :--- | :--- |
+| **OS** | Kali Linux, Ubuntu Desktop, Linux Mint |
+| **Networking** | Nmap, SSH/SCP, ICMP Diagnostics |
+| **Management** | Jira Service Management, GitHub Persistence |
+| **Security** | GPO Deployment, Identity Management (AD DS) |
+
+---
+
+### 📈 Current Learning Path
+- [x] Establish Dual-Node Network Handshake
+- [x] Automate Warehouse Monitoring
+- [ ] Integrate iMac (Linux Mint) Branch Office
+- [ ] CompTIA A+ Core 1 Certification Exam
+
+---
+📫 **Let's Connect:** [LinkedIn](https://www.linkedin.com/in/bobbyfalero)
 
 <!--
 **CyberSecFale/CyberSecFale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
