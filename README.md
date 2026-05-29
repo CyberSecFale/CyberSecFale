@@ -31,6 +31,13 @@
 - [ ] CompTIA A+ Core 1 Certification Exam
 
 ---
+
+### Ubuntu Workstation
+Managing repositories from GitHub Desktop on Ubuntu Linux.
+
+---
+
+
 📫 **Let's Connect:** [LinkedIn](https://www.linkedin.com/in/bobbyfalero)
 
 <!--
