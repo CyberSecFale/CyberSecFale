@@ -1,56 +1,39 @@
-# 🛡️ Abbiu Falero | Cybersecurity Analyst & Lab Architect
+# Bobby Falero | IT Support, Business Systems & Cybersecurity Labs
 
-> **Active CompTIA Core 1 Candidate** | Building Enterprise-Grade Security Simulations
+Owner of **FALE Network Solutions**. I bring experience in computer repair, customer support, and business operations to hands-on work with Linux, Windows, networking, and local AI systems.
 
----
+I am pursuing **IT support, desktop support, and NOC opportunities** while continuing to develop my cybersecurity skills. I work in English and Spanish.
 
-### 🚀 Featured Project: Unified Lab Supply Chain
-*Simulating a secure corporate data flow between diverse Linux nodes.*
+## Featured project: Operation Lenny
 
-* **Audit Node**: Kali Linux (Mini PC) - Service monitoring and data injection.
-* **Corporate HQ**: Ubuntu 24.04 (ThinkCentre) - Hardened storage warehouse.
-* **Automation**: Custom Bash scripts (`watchman.sh`) for real-time shipment detection.
-* **Protocols**: Secured via SSH/SCP encrypted tunnels.
+[**Lenny AI Workstation**](https://github.com/CyberSecFale/Lenny-AI-Workstation)
 
----
+A Linux home lab project covering workstation migration, selected Docker service recovery, local GPU inference, backup preparation, and access-policy troubleshooting.
 
-### 🛠️ Technical Toolkit
-| Category | Tools |
-| :--- | :--- |
-| **OS** | Kali Linux, Ubuntu Desktop, Linux Mint |
-| **Networking** | Nmap, SSH/SCP, ICMP Diagnostics |
-| **Management** | Jira Service Management, GitHub Persistence |
-| **Security** | GPO Deployment, Identity Management (AD DS) |
+During the December 2, 2026 migration, I verified a 2.5 Gbps negotiated workstation link and investigated an SSH connection failure using service checks, packet capture, and Tailscale policy review. Core services were restored; backup restoration testing remains pending.
 
----
+## Other portfolio work
 
-### 📈 Current Learning Path
-- [x] Establish Dual-Node Network Handshake
-- [x] Automate Warehouse Monitoring
-- [ ] Integrate iMac (Linux Mint) Branch Office
-- [ ] CompTIA A+ Core 1 Certification Exam
+- [Cybersecurity portfolio](https://github.com/CyberSecFale/cybersecurity-portfolio) — training projects and technical documentation.
+- [FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab) — lab simulations and automation.
+- [Certificates and training](https://github.com/CyberSecFale/Cybersecurity-Certifications) — learning records.
 
----
+## Practical focus
 
-### Ubuntu Workstation
-Managing repositories from GitHub Desktop on Ubuntu Linux.
+| Area | Tools and activities |
+|---|---|
+| Systems support | Linux, Windows, hardware diagnostics, service troubleshooting |
+| Networking | DHCP, link negotiation, ping, SSH, Tailscale |
+| Applications | Docker, Open WebUI, LM Studio |
+| Security practice | UFW review, packet capture, access-policy analysis |
+| Documentation | GitHub project records, diagnostic evidence, backup procedures |
 
----
+## Learning progress
 
+- Google Cybersecurity Certificate completed.
+- CompTIA A+ Core 1 exam passed February 6, 2026; Core 2 remains in progress. Full A+ certification is not yet complete.
+- Continuing Network+ and Security+ study.
 
-📫 **Let's Connect:** [LinkedIn](https://www.linkedin.com/in/bobbyfalero)
+I document what I tested, what the results support, and what still needs verification. AI assists with learning and documentation; I review its suggestions and retain responsibility for my work.
 
-<!--
-**CyberSecFale/CyberSecFale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Connect with me on LinkedIn](https://www.linkedin.com/in/bobbyfalero)
