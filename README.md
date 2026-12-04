@@ -14,7 +14,7 @@ I combine business systems development, computer repair, customer support, and b
 | Project | Focus | Record |
 |---|---|---|
 | **[Operation Lenny](https://github.com/CyberSecFale/Lenny-AI-Workstation)** | Linux workstation transition, Docker recovery, local GPU inference, and access-policy troubleshooting | **Nov. 24–Dec. 2, 2026 · six workdays**; core recovery milestone Dec. 2 |
-| [FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab) | Lab simulations and automation | Ongoing project documentation |
+| [FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab) | Lab infrastructure, portable administration, simulations and automation | Physical layout and Chromebook assessment documented; monitoring planned |
 | [Cybersecurity portfolio](https://github.com/CyberSecFale/cybersecurity-portfolio) | Security analysis, Linux permissions, SQL, and incident-response exercises | Training projects and practical case studies |
 
 ### Operation Lenny | Latest milestone
@@ -24,6 +24,12 @@ A six-workday transition from my previous workspace to my home lab, beginning No
 During the December 2 recovery session, I verified a 2.5 Gbps negotiated workstation link, restored selected Docker services, confirmed local GPU inference, and investigated an SSH restriction through service checks, packet capture, and Tailscale policy review. Backup archive checks passed; isolated restoration testing remains pending.
 
 [Read the case study](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/case-studies/2026-12-02-operation-lenny.md) · [View dates and recorded times](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/operation-lenny-timeline.md)
+
+### Infrastructure follow-up | December 3–4
+
+- [Flint 2 network integration](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/case-studies/2026-12-02-flint2-network-integration.md) — link negotiation, network-path correction, SSH policy troubleshooting and pending recovery checks.
+- [Home lab deployment and portable administration](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-04-home-lab-deployment.md) — physical layout and Chromebook Linux inventory; secure remote access not yet validated.
+- [Centralized hardware monitoring design](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/plans/centralized-hardware-monitoring.md) — proposed Zabbix dashboard and alerting; not yet deployed.
 
 ## Practical capabilities
 
