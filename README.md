@@ -1,9 +1,9 @@
 # Bobby Falero
 
-**IT Support · Business Systems · Cybersecurity Labs**  
+**Business Systems Development · IT Infrastructure · Cybersecurity · Local AI**  
 Owner, FALE Network Solutions · English / Spanish
 
-I combine computer repair, customer support, and business operations experience with hands-on Linux, Windows, networking, and local AI work. I am pursuing IT support, desktop support, and NOC opportunities while continuing my cybersecurity studies.
+I combine business systems development, computer repair, customer support, and business operations experience with hands-on Linux and Windows administration, networking, Docker, and local AI work. I am pursuing IT infrastructure, systems administration, technical support, NOC, and cybersecurity opportunities while continuing my technical education.
 
 [Portfolio](https://github.com/CyberSecFale/cybersecurity-portfolio) · [Operation Lenny](https://github.com/CyberSecFale/Lenny-AI-Workstation) · [LinkedIn](https://www.linkedin.com/in/bobbyfalero)
 
@@ -31,7 +31,9 @@ During the December 2 recovery session, I verified a 2.5 Gbps negotiated worksta
 |---|---|
 | Systems support | Linux, Windows, hardware diagnostics, service troubleshooting |
 | Networking | DHCP, link negotiation, ping, SSH, Tailscale |
-| Applications | Docker, Open WebUI, LM Studio |
+| Applications | Docker, Open WebUI, LM Studio, local language models |
+| Business systems | ERPNext and Frappe development environments |
+| Version control | Git, GitHub, technical documentation |
 | Security practice | UFW review, packet capture, access-policy analysis |
 | Documentation | Diagnostic evidence, project records, backup procedures |
 
@@ -50,6 +52,6 @@ During the December 2 recovery session, I verified a 2.5 Gbps negotiated worksta
 
 I document the problem, the evidence, the decision, and the result. AI supports learning and documentation; I evaluate its suggestions and retain responsibility for the work.
 
-For professional opportunities and résumé requests, [connect with me on LinkedIn](https://www.linkedin.com/in/bobbyfalero).
+My [LinkedIn profile](https://www.linkedin.com/in/bobbyfalero) features this GitHub portfolio alongside my résumé and provides additional professional experience, skills, and training context.
 
-*Profile updated December 3, 2026. Project timelines use Central Time where times are recorded.*
+*Profile updated December 4, 2026. Project timelines use Central Time where times are recorded.*
