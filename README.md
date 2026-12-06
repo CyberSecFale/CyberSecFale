@@ -14,14 +14,14 @@ I combine business systems development, computer repair, customer support, and b
 | Project | Focus | Record |
 |---|---|---|
 | **[Operation Lenny](https://github.com/CyberSecFale/Lenny-AI-Workstation)** | Linux workstation transition, Docker recovery, local GPU inference, and access-policy troubleshooting | **Nov. 24–Dec. 2, 2026 · six workdays**. Core recovery milestone December 2. |
-| [FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab) | Lab infrastructure, Zabbix monitoring, remote administration, and automation | Zabbix deployed. CPU, GPU, and NVMe readings verified. SSH recovery after reboot and desktop startup tested. |
+| [FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab) | Lab infrastructure, Zabbix monitoring, remote administration, and automation | CPU/GPU/NVMe readings, post-reboot SSH, desktop startup, problem/recovery emails and isolated Zabbix database restoration verified. |
 | [Cybersecurity portfolio](https://github.com/CyberSecFale/cybersecurity-portfolio) | Security analysis, Linux permissions, SQL, and incident-response exercises | Training projects and practical case studies. |
 
 ### Operation Lenny | December 2 recovery milestone
 
 A six-workday transition from my previous workspace to my home lab, beginning November 24. Preparation, shutdown, physical relocation, and service recovery happened in stages.
 
-During the December 2 recovery session, I verified a 2.5 Gbps negotiated workstation link, restored selected Docker services, confirmed local GPU inference, and investigated an SSH restriction through service checks, packet capture, and Tailscale policy review. Backup archive checks passed. Isolated restoration testing remains pending.
+During the December 2 recovery session, I verified a 2.5 Gbps negotiated workstation link, restored selected Docker services, confirmed local GPU inference, and investigated an SSH restriction through service checks, packet capture, and Tailscale policy review. Backup archive checks passed. Restoration of those workstation-migration archives remains pending; the separate Zabbix database restore is documented below.
 
 [Read the case study](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/case-studies/2026-12-02-operation-lenny.md) · [View dates and recorded times](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/operation-lenny-timeline.md)
 
@@ -29,7 +29,7 @@ During the December 2 recovery session, I verified a 2.5 Gbps negotiated worksta
 
 - Documented link negotiation, network-path correction, and SSH access troubleshooting. [Flint 2 network integration](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/case-studies/2026-12-02-flint2-network-integration.md)
 - Documented the physical lab layout, Chromebook Linux inventory, and portable administration workflow. [Home lab deployment and portable administration](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-04-home-lab-deployment.md)
-- Deployed Zabbix and verified CPU, GPU, and NVMe temperature readings. Notification testing remains pending. [Centralized hardware monitoring roadmap](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/plans/centralized-hardware-monitoring.md)
+- Deployed Zabbix and verified CPU, GPU, and NVMe temperature readings, automatic problem/recovery emails, and isolated database restoration. [Centralized hardware monitoring roadmap](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/plans/centralized-hardware-monitoring.md)
 
 ### Beelink monitoring | December 5, 2026
 
@@ -37,7 +37,11 @@ I deployed Zabbix on the Beelink and verified CPU, GPU, and NVMe temperature rea
 
 I also configured and tested automatic startup of the portrait monitoring layout, with a terminal above the browser and Zabbix and ChatGPT available as tabs. I reviewed and acknowledged a package-change alert following the installation of the window-positioning tool.
 
-Notification delivery testing and investigation of earlier power interruptions remain open. Dashboard refinement is deferred.
+I verified automatic problem and recovery emails using a temporary test trigger, then removed it. I backed up the Zabbix database and configuration, verified a separate copy on LENNY, and successfully restored the database and roles in an isolated PostgreSQL container.
+
+[Read the monitoring, alert, and database recovery case study](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-05-beelink-alerts-backup-recovery.md)
+
+Investigation of earlier power interruptions, recurring backup scheduling, and a complete Zabbix service rebuild remain open. Dashboard refinement is deferred.
 
 ## Practical capabilities
 
