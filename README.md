@@ -7,6 +7,13 @@ I combine business systems development, computer repair, customer support, and b
 
 [Portfolio](https://github.com/CyberSecFale/cybersecurity-portfolio) · [Operation Lenny](https://github.com/CyberSecFale/Lenny-AI-Workstation) · [LinkedIn](https://www.linkedin.com/in/bobbyfalero)
 
+
+## 📰 FNS Daily Tech Rundown
+
+Daily technology, cybersecurity, artificial intelligence, and IT infrastructure intelligence from **FALE Network Solutions**. Each edition includes source links, practical takeaways, and a clear distinction between verified reporting and FNS analysis. Prepared with **AI-JAKK (AI-assisted)**.
+
+**[Read the latest Rundown and browse all editions](https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/README.md)**
+
 ---
 
 ## Featured work
@@ -73,4 +80,4 @@ I document the problem, the evidence, the decision, and the result. AI supports 
 
 My LinkedIn profile features this GitHub portfolio alongside my résumé and provides additional professional experience, skills, and training context. [LinkedIn](https://www.linkedin.com/in/bobbyfalero)
 
-*Profile updated December 5, 2026. Project timelines use Central Time where times are recorded.*
+*Profile updated December 7, 2026. Project timelines use Central Time where times are recorded.*
