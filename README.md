@@ -1,18 +1,35 @@
-# Bobby Falero
+<table>
+<tr>
+<td width="60%" valign="top">
 
-**Business Systems Development · IT Infrastructure · Cybersecurity · Local AI**  
+<h1>Bobby Falero</h1>
+
+<strong>Business Systems Development · IT Infrastructure · Cybersecurity · Local AI</strong><br>
 Owner, FALE Network Solutions · English / Spanish
 
-I combine business systems development, computer repair, customer support, and business operations experience with hands-on Linux and Windows administration, networking, Docker, and local AI work. I am pursuing IT infrastructure, systems administration, technical support, NOC, and cybersecurity opportunities while continuing my technical education.
+<p>I combine business systems development, computer repair, customer support, and business operations experience with hands-on Linux and Windows administration, networking, Docker, and local AI work. I am pursuing IT infrastructure, systems administration, technical support, NOC, and cybersecurity opportunities while continuing my technical education.</p>
 
-[Portfolio](https://github.com/CyberSecFale/cybersecurity-portfolio) · [Operation Lenny](https://github.com/CyberSecFale/Lenny-AI-Workstation) · [LinkedIn](https://www.linkedin.com/in/bobbyfalero)
+<p><a href="https://github.com/CyberSecFale/cybersecurity-portfolio">Portfolio</a> · <a href="https://github.com/CyberSecFale/Lenny-AI-Workstation">Operation Lenny</a> · <a href="https://www.linkedin.com/in/bobbyfalero">LinkedIn</a></p>
 
+</td>
+<td width="40%" valign="top">
 
-## 📰 FNS Daily Tech Rundown
+<sub>FALE NETWORK SOLUTIONS · DAILY BRIEFING</sub>
+<h2>FNS Daily Tech Rundown</h2>
 
-Daily technology, cybersecurity, artificial intelligence, and IT infrastructure intelligence from **FALE Network Solutions**. Each edition includes source links, practical takeaways, and a clear distinction between verified reporting and FNS analysis. Prepared with **AI-JAKK (AI-assisted)**.
+<p><strong>Good morning, FALE geeks!</strong></p>
+<p>Technology, cybersecurity, AI and IT infrastructure intelligence, with source links, practical takeaways and the FNS perspective.</p>
 
-**[Read the latest Rundown and browse all editions](https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/README.md)**
+<h3>Latest edition</h3>
+<p><strong><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-09.md">December 9, 2026 → Read the briefing</a></strong></p>
+<p>Microsoft security updates · supply-chain security · Ubuntu · AI governance</p>
+
+<p><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/README.md">Browse all editions</a></p>
+<p><sub>Bobby Falero · Founder, FALE Network Solutions<br>Prepared with AI-JAKK (AI-assisted).</sub></p>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -80,4 +97,4 @@ I document the problem, the evidence, the decision, and the result. AI supports 
 
 My LinkedIn profile features this GitHub portfolio alongside my résumé and provides additional professional experience, skills, and training context. [LinkedIn](https://www.linkedin.com/in/bobbyfalero)
 
-*Profile updated December 7, 2026. Project timelines use Central Time where times are recorded.*
+*Profile updated December 9, 2026. Project timelines use Central Time where times are recorded.*
