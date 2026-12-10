@@ -69,6 +69,12 @@ I verified automatic problem and recovery emails using a temporary test trigger,
 
 Investigation of earlier power interruptions, recurring backup scheduling, and a complete Zabbix service rebuild remain open. Dashboard refinement is deferred.
 
+### December 10, 2026 | Live incident response and recovery
+
+Zabbix swap warning and operator-reported latency prompted Linux and Firefox diagnostics. Sequential memory optimization recovered 13.9 GiB of reported used RAM; residual lag led to a confirmed NVIDIA driver/library mismatch. A controlled kernel restart restored matching drivers, container services and normal responsiveness, verified by the operator and independent monitoring. No hardware purchase required.
+
+[Browser resource optimization](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-10-browser-memory-optimization.md) · [NVIDIA remediation and recovery](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-10-nvidia-driver-recovery.md) · [Daily engineering log](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/daily-logs/2026-12-10.md)
+
 ## Practical capabilities
 
 | Area | Tools and activities |
@@ -99,4 +105,4 @@ I document the problem, the evidence, the decision, and the result. AI supports 
 
 My LinkedIn profile features this GitHub portfolio alongside my résumé and provides additional professional experience, skills, and training context. [LinkedIn](https://www.linkedin.com/in/bobbyfalero)
 
-*Profile updated December 9, 2026. Project timelines use Central Time where times are recorded.*
+*Profile updated December 10, 2026. Project timelines use Central Time where times are recorded.*
