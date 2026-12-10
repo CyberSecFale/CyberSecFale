@@ -14,8 +14,10 @@ Owner, FALE Network Solutions · English / Spanish
 </td>
 <td width="40%" valign="top">
 
+<img src="bobby-headshot.png" alt="Bobby Falero — FNS Daily Tech Rundown" width="100" align="left">
 <sub>FALE NETWORK SOLUTIONS · DAILY BRIEFING</sub>
 <h2>FNS Daily Tech Rundown</h2>
+<br clear="all">
 
 <p><strong>Good morning, FALE geeks!</strong></p>
 <p>Technology, cybersecurity, AI and IT infrastructure intelligence, with source links, practical takeaways and the FNS perspective.</p>
