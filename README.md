@@ -19,12 +19,15 @@ Owner, FALE Network Solutions · English / Spanish
 <h2>FNS Daily Tech Rundown</h2>
 <br clear="all">
 
-<p><strong>Good morning, FALE geeks!</strong></p>
-<p>Technology, cybersecurity, AI and IT infrastructure intelligence, with source links, practical takeaways and the FNS perspective.</p>
+<p><strong>Good morning, FALE Geeks!</strong></p>
+<p>I break down the daily technology, cybersecurity, AI and IT infrastructure news—what happened, why it matters, and how I see it connecting to my work at FALE Network Solutions. I include direct sources so you can read the original information and draw your own conclusions.</p>
 
 <h3>Latest edition</h3>
-<p><strong><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-09.md">December 9, 2026 → Read the briefing</a></strong></p>
-<p>Microsoft security updates · supply-chain security · Ubuntu · AI governance</p>
+<p><strong><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-12.md">December 12, 2026 → Read the briefing</a></strong></p>
+<p>GPT-6.3 Astra · IIS/ASP.NET security guidance · Vite exploitation update · Ubuntu fixes</p>
+
+<h3>Recent editions</h3>
+<p><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-11.md">December 11, 2026</a> · <a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-10.md">December 10, 2026</a> · <a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-09.md">December 9, 2026</a></p>
 
 <p><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/README.md">Browse all editions</a></p>
 <p><sub>Bobby Falero · Founder, FALE Network Solutions<br>Prepared with AI-JAKK (AI-assisted).</sub></p>
