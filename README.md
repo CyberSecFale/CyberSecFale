@@ -23,11 +23,11 @@ Owner, FALE Network Solutions · English / Spanish
 <p>I break down the daily technology, cybersecurity, AI and IT infrastructure news—what happened, why it matters, and how I see it connecting to my work at FALE Network Solutions. I include direct sources so you can read the original information and draw your own conclusions.</p>
 
 <h3>Latest edition</h3>
-<p><strong><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-16.md">December 16, 2026 → Read the briefing</a></strong></p>
-<p>My take on Copilot cloud access, CI secret leaks, Microsoft 365 phishing, backup restore fixes and fake game downloads.</p>
+<p><strong><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-17.md">December 17, 2026 → Read the briefing</a></strong></p>
+<p>My take on the Redis incident, Gemini Titanium, Ubuntu pip fixes and scheduled repository scans.</p>
 
 <h3>Recent editions</h3>
-<p><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-15.md">December 15, 2026</a> · <a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-14.md">December 14, 2026</a> · <a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-13.md">December 13, 2026</a></p>
+<p><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-16.md">December 16, 2026</a> · <a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-15.md">December 15, 2026</a> · <a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-14.md">December 14, 2026</a></p>
 
 <p><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/README.md">Browse all editions</a></p>
 <p><sub>Bobby Falero · Founder, FALE Network Solutions<br>Prepared with AI-JAKK (AI-assisted).</sub></p>
