@@ -23,11 +23,11 @@ Owner, FALE Network Solutions · English / Spanish
 <p>I break down the daily technology, cybersecurity, AI and IT infrastructure news—what happened, why it matters, and how I see it connecting to my work at FALE Network Solutions. I include direct sources so you can read the original information and draw your own conclusions.</p>
 
 <h3>Latest edition</h3>
-<p><strong><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-25.md">December 25, 2026 → Read the briefing</a></strong></p>
-<p>My Christmas wishes, plus Anacron supply-chain security, CatDV updates, Copilot automation controls and Finnix recovery tools.</p>
+<p><strong><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-26.md">December 26, 2026 → Read the briefing</a></strong></p>
+<p>My take on Ubuntu's Anacron fix, PaperCut patch planning, Kali 2026.4, Dell updater security and a targeted llama.cpp change.</p>
 
 <h3>Recent editions</h3>
-<p><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-24.md">December 24, 2026</a> · <a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-23.md">December 23, 2026</a> · <a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-22.md">December 22, 2026</a></p>
+<p><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-25.md">December 25, 2026</a> · <a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-24.md">December 24, 2026</a> · <a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-23.md">December 23, 2026</a></p>
 
 <p><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/README.md">Browse all editions</a></p>
 <p><sub>Bobby Falero · Founder, FALE Network Solutions<br>Prepared with AI-JAKK (AI-assisted).</sub></p>
