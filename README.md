@@ -23,11 +23,11 @@ Owner, FALE Network Solutions · English / Spanish
 <p>I break down the daily technology, cybersecurity, AI and IT infrastructure news—what happened, why it matters, and how I see it connecting to my work at FALE Network Solutions. I include direct sources so you can read the original information and draw your own conclusions.</p>
 
 <h3>Latest edition</h3>
-<p><strong><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-31.md">December 31, 2026 → Read the briefing</a></strong></p>
-<p>My year-end reflection, Google's testing-environment breach, OpenSSH maintenance and new hosted and local voice agents.</p>
+<p><strong><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2027/2027-01-01.md">January 1, 2027 → Read the briefing</a></strong></p>
+<p>My fresh start for 2027: PHP support deadlines, llama.cpp caching, Arcane backups and Xinference recovery.</p>
 
 <h3>Recent editions</h3>
-<p><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-30.md">December 30, 2026</a> · <a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-29.md">December 29, 2026</a> · <a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-28.md">December 28, 2026</a></p>
+<p><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-31.md">December 31, 2026</a> · <a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-30.md">December 30, 2026</a> · <a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/2026/2026-12-29.md">December 29, 2026</a></p>
 
 <p><a href="https://github.com/CyberSecFale/cybersecurity-portfolio/blob/main/fns-daily-tech-rundown/README.md">Browse all editions</a></p>
 <p><sub>Bobby Falero · Founder, FALE Network Solutions<br>Prepared with AI-JAKK (AI-assisted).</sub></p>
